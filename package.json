@@ -1,0 +1,31 @@
+{
+  "name": "rsdoctor-next-loader-pitch-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal reproduction for Rsdoctor loader pitch/normal result lookup",
+  "scripts": {
+    "dev": "next dev",
+    "dev:report": "cross-env NEXT_TELEMETRY_DISABLED=1 RSDOCTOR=1 next dev",
+    "build": "next build",
+    "build:report": "cross-env NEXT_TELEMETRY_DISABLED=1 RSDOCTOR=1 next build",
+    "inspect:report": "node scripts/inspect-report.mjs",
+    "analyze": "rsdoctor analyze --profile rsdoctor/client/.rsdoctor/manifest.json"
+  },
+  "dependencies": {
+    "next": "15.5.10",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@rsdoctor/cli": "1.6.2",
+    "@rsdoctor/webpack-plugin": "1.6.2",
+    "@types/node": "22.19.7",
+    "@types/react": "18.3.28",
+    "@types/react-dom": "18.3.7",
+    "cross-env": "7.0.3",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
